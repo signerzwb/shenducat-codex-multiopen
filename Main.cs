@@ -14,7 +14,7 @@ using System.Web.Script.Serialization;
 using System.Windows.Forms;
 [assembly: System.Reflection.AssemblyTitle("ShenduCat Codex MultiOpen")]
 [assembly: System.Reflection.AssemblyProduct("ShenduCat Codex Multi-Open")]
-[assembly: System.Reflection.AssemblyFileVersion("1.0.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.2.0.0")]
 
 public class Route {
     public string Id {get;set;}
@@ -380,7 +380,7 @@ class MainWindow : Form {
     }
     MainWindow(){
         data=Language.Demo?Language.Sample():Profiles.Load();
-        Text=Language.T("神都猫 Codex 多开工具 v1.0","ShenduCat Codex Multi-Open v1.0");
+        Text=Language.T("神都猫 Codex 多开工具 v1.2","ShenduCat Codex Multi-Open v1.2");
         Icon=Icon.ExtractAssociatedIcon(typeof(MainWindow).Assembly.Location);
         Font=new Font("Microsoft YaHei UI",10);
         StartPosition=FormStartPosition.CenterScreen;
@@ -405,7 +405,7 @@ class MainWindow : Form {
             tabs[i].TextAlign=ContentAlignment.MiddleLeft;tabs[i].Padding=new Padding(12,0,0,0);
         }
         Rule(this,140,58,1,553);
-        Mark(rail,"v1.0",19,507,94,23,9,false,"muted");
+        Mark(rail,"v1.2",19,507,94,23,9,false,"muted");
         for(int i=0;i<4;i++) pages[i]=Surface(this,141,58,859,509,"canvas");
         BuildHome();BuildRoutes();BuildStorage();BuildAbout();
         Rule(this,141,567,859,1);
@@ -556,7 +556,7 @@ class MainWindow : Form {
     void BuildAbout(){
         var pg=pages[3];
         Mark(pg,Language.T("关于神都猫","About ShenduCat"),32,28,792,48,22,true,"ink");
-        Mark(pg,Language.T("Codex 多开工具  v1.0","Codex Multi-Open v1.0"),33,81,789,27,11,false,"muted");
+        Mark(pg,Language.T("Codex 多开工具  v1.2","Codex Multi-Open v1.2"),33,81,789,27,11,false,"muted");
         var box=Surface(pg,32,135,794,150,"surface");
         Mark(box,Language.T("QQ 讨论群","QQ discussion group"),20,17,741,27,11,true,"ink");
         Mark(box,GroupNo,20,49,340,44,19,true,"ink");

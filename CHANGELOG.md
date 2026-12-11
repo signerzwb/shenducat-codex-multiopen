@@ -1,3 +1,18 @@
+﻿# v1.2
+
+- 路由版的模型菜单只提供该路由设置的 API 模型。主 Codex 不变。
+- The routed Codex model menu uses the API model configured for that route. Primary Codex is unchanged.
+
+# v1.1.1
+
+- 启动提示在显示期间置前。
+- Launch dialogs stay in front while open.
+
+# v1.1 更新说明 / Release notes
+
+- 当前路由没有窗口但仍在后台时，启动器提供取消或确认结束后再启动。不会结束主 Codex 或其他路由。
+- If the selected route is running without a window, cancel or confirm ending it before relaunching. Primary Codex and other routes are not stopped.
+
 # v1.0 更新说明 / Release notes
 
 ## 简体中文

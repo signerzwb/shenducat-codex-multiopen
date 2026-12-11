@@ -1,4 +1,8 @@
-# 神都猫 Codex 多开工具 v1.0
+# 神都猫 Codex 多开工具 v1.2
+
+**[下载 Windows v1.2](downloads/ShenduCat-Codex-MultiOpen-v1.2-windows.zip)** · [v1.0 旧版](downloads/ShenduCat-Codex-MultiOpen-v1.0-windows.zip) · [更新说明](CHANGELOG.md)
+
+v1.2 让路由窗口的模型菜单与启动器中配置的 API 模型一致，并修复路由留在后台时的重启提示。升级时将新版解压到新目录；原路由、密钥和对话仍位于原数据目录。先保存正在运行的任务，再退出并用新版重开路由窗口。主 Codex 无需退出。
 
 [English ↓](#english)
 
@@ -54,7 +58,11 @@
 
 <a id="english"></a>
 
-# ShenduCat Codex Multi-Open v1.0
+# ShenduCat Codex Multi-Open v1.2
+
+**[Download Windows v1.2](downloads/ShenduCat-Codex-MultiOpen-v1.2-windows.zip)** · [Previous v1.0](downloads/ShenduCat-Codex-MultiOpen-v1.0-windows.zip) · [Release notes](CHANGELOG.md)
+
+v1.2 shows the configured API model in the routed window and adds a visible restart prompt when that route remains in the background. Extract to a new folder; profiles, credentials, and chats remain in their existing data location. Finish ongoing work before restarting the routed window. Leave primary Codex open.
 
 An independent Windows launcher for running a subscription profile and an API-routed profile side by side from the same original Codex desktop installation. You still chat and work in the original Codex app. This project does not bundle the official client or require CC Switch.
 
