@@ -1,8 +1,8 @@
-# 神都猫 Codex 多开工具 v1.2
+﻿# 神都猫 Codex 多开工具 v1.3
 
-**[下载 Windows v1.2](downloads/ShenduCat-Codex-MultiOpen-v1.2-windows.zip)** · [v1.0 旧版](downloads/ShenduCat-Codex-MultiOpen-v1.0-windows.zip) · [更新说明](CHANGELOG.md)
+**[下载 Windows v1.3](downloads/ShenduCat-Codex-MultiOpen-v1.3-windows.zip)** · [v1.0 旧版](downloads/ShenduCat-Codex-MultiOpen-v1.0-windows.zip) · [更新说明](CHANGELOG.md)
 
-v1.2 让路由窗口的模型菜单与启动器中配置的 API 模型一致，并修复路由留在后台时的重启提示。升级时将新版解压到新目录；原路由、密钥和对话仍位于原数据目录。先保存正在运行的任务，再退出并用新版重开路由窗口。主 Codex 无需退出。
+v1.3 让路由窗口的模型菜单与启动器中配置的 API 模型一致，并修复路由留在后台时的重启提示。升级时将新版解压到新目录；原路由、密钥和对话仍位于原数据目录。先保存正在运行的任务，再退出并用新版重开路由窗口。主 Codex 无需退出。
 
 [English ↓](#english)
 
@@ -50,7 +50,7 @@ v1.2 让路由窗口的模型菜单与启动器中配置的 API 模型一致，�
 
 - 在源码目录运行：powershell -NoProfile -ExecutionPolicy RemoteSigned -File .\build.ps1 -Test。需 Windows 的 .NET Framework 编译工具。不需要为了此项目改变系统的全局脚本策略。
 - 运行包内的 EXE 和 Launch-Route.ps1 需要留在同一文件夹。项目不分发任何 OpenAI 官方程序。
-- 原版双开是非官方 MSIX 启动方式。原版空白配置并行和数据分离已在 26.1123.13983.0、26.1201.5006.0 验证。未经验证的客户端版本会拦截路由启动，不影响主窗口入口。
+- 原生双开使用 Windows MSIX 启动机制。从 v1.3 起不按版本号拦截；新版兼容性以本机实测为准。
 - 已测试：本机 UI、主题／语言切换、上下文预设、模拟模型列表、安全的本地凭据存取，以及上述版本原版第二窗口。是否能用真实网关完成原版对话，要用该网关新密钥单独验证。
 - 反馈可用 GitHub issues 或 QQ 讨论群 **340983417**。反馈时请附启动器版本、Codex 版本和脱敏错误，不要发送 API Key 或真实对话。
 
@@ -58,11 +58,11 @@ v1.2 让路由窗口的模型菜单与启动器中配置的 API 模型一致，�
 
 <a id="english"></a>
 
-# ShenduCat Codex Multi-Open v1.2
+# ShenduCat Codex Multi-Open v1.3
 
-**[Download Windows v1.2](downloads/ShenduCat-Codex-MultiOpen-v1.2-windows.zip)** · [Previous v1.0](downloads/ShenduCat-Codex-MultiOpen-v1.0-windows.zip) · [Release notes](CHANGELOG.md)
+**[Download Windows v1.3](downloads/ShenduCat-Codex-MultiOpen-v1.3-windows.zip)** · [Previous v1.0](downloads/ShenduCat-Codex-MultiOpen-v1.0-windows.zip) · [Release notes](CHANGELOG.md)
 
-v1.2 shows the configured API model in the routed window and adds a visible restart prompt when that route remains in the background. Extract to a new folder; profiles, credentials, and chats remain in their existing data location. Finish ongoing work before restarting the routed window. Leave primary Codex open.
+v1.3 shows the configured API model in the routed window and adds a visible restart prompt when that route remains in the background. Extract to a new folder; profiles, credentials, and chats remain in their existing data location. Finish ongoing work before restarting the routed window. Leave primary Codex open.
 
 An independent Windows launcher for running a subscription profile and an API-routed profile side by side from the same original Codex desktop installation. You still chat and work in the original Codex app. This project does not bundle the official client or require CC Switch.
 
@@ -106,6 +106,6 @@ This is **not a full replacement for CC Switch**. It does not configure other ap
 
 - From the source folder, run: powershell -NoProfile -ExecutionPolicy RemoteSigned -File .\build.ps1 -Test. Uses the Windows .NET Framework build tools. No permanent system-wide policy changes are required.
 - Keep the launcher EXE and Launch-Route.ps1 in the same release folder. No official OpenAI binaries are redistributed.
-- Parallel launch uses an unofficial Windows MSIX mechanism. Blank-profile isolation was verified on package builds 26.1123.13983.0 and 26.1201.5006.0. Untested builds are blocked for routed launch; the primary launcher remains available.
+- Parallel launch uses a Windows MSIX mechanism. From v1.3, package versions are not restricted by an allowlist. Validate updated Codex builds on your machine.
 - Verified: desktop UI, theme and language switching, context presets, mock model catalog, local encrypted key storage, and the original second window on the builds above. Verify a native conversation with your gateway separately.
 - Feedback: GitHub Issues or QQ group **340983417**. Report your launcher and Codex versions and a sanitized error. Do not include keys or private conversations.

@@ -141,9 +141,8 @@ try{
  if((Get-Item -LiteralPath $marker -Force).Attributes -band [IO.FileAttributes]::ReparsePoint){throw (Msg '数据目录标识不能是链接。' 'The data marker cannot be a link.')}
  if([IO.File]::ReadAllText($marker) -ne 'shenducat-codex-profile-root-v1'){throw (Msg '数据目录标识不匹配。' 'Data folder marker mismatch.')}
  $p=Get-AppxPackage -Name OpenAI.Codex
- if(!$p -or $p.Version.ToString() -notin '26.1123.13983.0','26.1201.5006.0'){
-   throw (Msg '这个 Windows Codex 版本没有通过双开验证，已停止路由启动。' 'This Windows Codex build has not been verified for parallel launch. Routed launch was stopped.')
- }
+ if(!$p){throw (Msg '未找到已安装的 Windows Codex。' 'The Windows Codex package is not installed.')}
+
  $exe=Join-Path $p.InstallLocation 'app\ChatGPT.exe'
  $ui=Join-Path $profile 'desktop-data'
  $home2=Join-Path $profile 'codex-home'

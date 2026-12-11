@@ -1,4 +1,12 @@
-﻿# v1.2
+﻿# v1.3
+
+- 移除 Windows Codex 版本号白名单；新版可直接尝试启动路由 Codex。
+- 保留路由配置、对话目录和进程隔离检查。
+
+- Removed the Windows Codex version allowlist so updated builds can attempt routed launch.
+- Preserved route configuration, conversation directory, and process isolation checks.
+
+# v1.2
 
 - 路由版的模型菜单只提供该路由设置的 API 模型。主 Codex 不变。
 - The routed Codex model menu uses the API model configured for that route. Primary Codex is unchanged.
