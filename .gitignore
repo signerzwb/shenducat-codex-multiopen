@@ -1,0 +1,16 @@
+*.exe
+*.pdb
+.env
+*.key
+routes.json
+auth.json
+config.toml
+*.sqlite*
+*.jsonl
+*.log
+ShenduCatCodexProfiles/
+credentials/
+
+credentials/
+appearance.txt
+language.txt
